@@ -11,7 +11,7 @@
 .
 ├── frontend/                 Vue 3 + Vite + TypeScript 前端
 │   ├── src/views/WorkbenchView.vue|tsx  全部模块共享工作台
-│   ├── src/data/modules.ts              18个业务模块配置
+│   ├── src/data/modules.ts              21个业务模块配置
 │   ├── src/api/              统一请求封装
 │   └── vite.config.ts        dev server 配置（open: false）
 ├── backend/                  FastAPI（Python） 后端
@@ -63,6 +63,7 @@ npm run dev
 | 烘干批次 | `drying` | 烘干批次 | 批次编号、进粮日期、水分率 |
 | 仓储记录 | `storage` | 仓储记录 | 入库日期、仓号柜号、入库重量 |
 | 品质检测 | `quality` | 品质检测 | 检测日期、样本编号、检测项目 |
+| 检测交样 | `sampleslip` | 交样联 | 批次编号、样袋编号、检测轮次 |
 | 变更签收 | `change` | 变更单 | 变更事项、影响田块、生效日期 |
 | 田管进度 | `progress` | 田管进度 | 田块编号、当前阶段、完成率 |
 | 农事笔记 | `note` | 农事笔记 | 记录日期、田块编号、观察内容 |

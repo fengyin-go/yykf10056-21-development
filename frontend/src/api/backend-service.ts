@@ -96,6 +96,10 @@ export const CROSS_MODULE_MAP: Record<string, Array<{ label: string; endpoint: s
   ],
   drying: [
     { label: '水分质检建议', endpoint: 'drying-quality' },
+    { label: '交样联核查', endpoint: 'drying-sample-slips' },
+  ],
+  sampleslip: [
+    { label: '同轮交样核查', endpoint: 'sample-slip-round' },
   ],
   task: [
     { label: '农机调配匹配', endpoint: 'task-machine' },
